@@ -1,0 +1,108 @@
+{
+  "source_file": "C:\\Users\\DELL\\ai-tech-consultant\\task3_meeting_to_scope\\data\\sample_meeting.txt",
+  "total_items": 4,
+  "items": [
+    {
+      "id": "scope_01",
+      "requirement": "We need to configure member search results pages and review SEO settings before launch.",
+      "status": "confirmed_in_kb",
+      "risk": "medium",
+      "knowledge_brain": {
+        "answered": true,
+        "citations": [
+          {
+            "title": "Members-Only Content | Brilliant Directories Documentation | BD Support",
+            "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+            "score": 136
+          },
+          {
+            "title": "Adding SEO & Content To A Specific Member Search Results Page - Turn Dynamic Pages Into Static Pages | Brilliant Directories Documentation | BD Support",
+            "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000002518-adding-seo-content-to-a-specific-member-search-results-page-turn-dynamic-pages-into-static-pages",
+            "score": 112
+          },
+          {
+            "title": "What The Brilliant Directories Support Team Can Help With | Brilliant Directories Documentation | BD Support",
+            "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+            "score": 86
+          }
+        ],
+        "human_task": null,
+        "error": null
+      }
+    },
+    {
+      "id": "scope_02",
+      "requirement": "Client asked about importing existing members via CSV and setting up website notifications.",
+      "status": "confirmed_in_kb",
+      "risk": "low",
+      "knowledge_brain": {
+        "answered": true,
+        "citations": [
+          {
+            "title": "How To Import Members Via CSV File | Brilliant Directories Documentation | BD Support",
+            "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+            "score": 110
+          },
+          {
+            "title": "301 Redirects | Brilliant Directories Documentation | BD Support",
+            "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682632-301-redirects",
+            "score": 56
+          },
+          {
+            "title": "Editing The SEO Of Member Search Results Pages | Brilliant Directories Documentation | BD Support",
+            "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682656-editing-the-seo-of-member-search-results-pages",
+            "score": 36
+          }
+        ],
+        "human_task": null,
+        "error": null
+      }
+    },
+    {
+      "id": "scope_03",
+      "requirement": "Stakeholder requested a custom quantum billing webhook by next week.",
+      "status": "needs_clarification",
+      "risk": "high",
+      "knowledge_brain": {
+        "answered": false,
+        "citations": [],
+        "human_task": {
+          "id": "task_0003",
+          "question": "Stakeholder requested a custom quantum billing webhook by next week.",
+          "status": "open",
+          "created_at": "2026-12-10T15:22:33.586592+00:00",
+          "answer": null
+        },
+        "error": null
+      }
+    },
+    {
+      "id": "scope_04",
+      "requirement": "Team should add a sidebar layout on the homepage and confirm deliverables.",
+      "status": "confirmed_in_kb",
+      "risk": "low",
+      "knowledge_brain": {
+        "answered": true,
+        "citations": [
+          {
+            "title": "Predictive Keyword Search | Brilliant Directories Documentation | BD Support",
+            "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search",
+            "score": 151
+          },
+          {
+            "title": "Emails \u00bb Send Newsletter \u00bb New Email Newsletter | Brilliant Directories Documentation | BD Support",
+            "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000004622-emails-send-newsletter-new-email-newsletter",
+            "score": 148
+          },
+          {
+            "title": "How To Enable Remote MySQL Access | Brilliant Directories Documentation | BD Support",
+            "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000681790-how-to-enable-remote-mysql-access",
+            "score": 98
+          }
+        ],
+        "human_task": null,
+        "error": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+﻿Kickoff notes - Client Portal & Directory Setup:
+- We need to configure member search results pages and review SEO settings before launch.
+- Client asked about importing existing members via CSV and setting up website notifications.
+- Stakeholder requested a custom quantum billing webhook by next week.
+- Team should add a sidebar layout on the homepage and confirm deliverables.
