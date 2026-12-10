@@ -51,3 +51,29 @@ def search(q: str = "", limit: int = 5) -> dict:
 
     scored.sort(key=lambda x: x["score"], reverse=True)
     return {"query": q, "results": scored[:limit]}
+
+
+@app.get("/search-images")
+def search_images(q: str = "", limit: int = 5) -> dict:
+    if not NOTES_FILE.exists() or not q.strip():
+        return {"query": q, "results": []}
+
+    notes = json.loads(NOTES_FILE.read_text(encoding="utf-8"))
+    terms = [t.lower() for t in q.strip().split() if t.strip()]
+    matches = []
+
+    for url, info in notes.items():
+        title = info.get("title", "")
+        haystack = f"{title}\n{url}".lower()
+        score = sum(haystack.count(term) for term in terms)
+        if score > 0:
+            matches.append({
+                "score": score,
+                "title": title,
+                "url": url,
+                "image_count": info.get("image_count", 0),
+                "sample_images": info.get("sample_images", []),
+            })
+
+    matches.sort(key=lambda x: x["score"], reverse=True)
+    return {"query": q, "results": matches[:limit]}
