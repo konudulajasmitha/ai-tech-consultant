@@ -21,6 +21,20 @@
       "status": "open",
       "created_at": "2026-12-10T15:22:33.586592+00:00",
       "answer": null
+    },
+    {
+      "id": "task_0004",
+      "question": "Urgent: Custom quantum billing hook. Please check if Brilliant Directories supports quantum billing webhooks by tomorrow afternoon.",
+      "status": "open",
+      "created_at": "2026-12-10T15:28:22.618881+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0005",
+      "question": "Stakeholder requested a custom quantum billing webhook by next week.",
+      "status": "open",
+      "created_at": "2026-12-10T15:28:23.310507+00:00",
+      "answer": null
     }
   ]
 }
