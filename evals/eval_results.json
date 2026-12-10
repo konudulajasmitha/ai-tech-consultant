@@ -1,0 +1,52 @@
+{
+  "llm_access": "unpaid_no_api_key",
+  "suites": [
+    {
+      "task": "task1_knowledge_brain",
+      "variant": "threshold_min1",
+      "mode": "live_api",
+      "cases": 20,
+      "passed": 20,
+      "pass_rate": 1.0,
+      "avg_latency_ms": 87.27,
+      "estimated_cost_inr": 0.0
+    },
+    {
+      "task": "task1_knowledge_brain",
+      "variant": "threshold_min2",
+      "mode": "live_api",
+      "cases": 20,
+      "passed": 20,
+      "pass_rate": 1.0,
+      "avg_latency_ms": 87.29,
+      "estimated_cost_inr": 0.0
+    },
+    {
+      "task": "task2_inbox_agent",
+      "variant": "keywords_basic",
+      "cases": 20,
+      "passed": 20,
+      "pass_rate": 1.0,
+      "avg_latency_ms": 0.01,
+      "estimated_cost_inr": 0.0
+    },
+    {
+      "task": "task2_inbox_agent",
+      "variant": "keywords_strict",
+      "cases": 20,
+      "passed": 20,
+      "pass_rate": 1.0,
+      "avg_latency_ms": 0.02,
+      "estimated_cost_inr": 0.0
+    },
+    {
+      "task": "task3_meeting_to_scope",
+      "variant": "scope_rules_v1",
+      "cases": 20,
+      "passed": 20,
+      "pass_rate": 1.0,
+      "avg_latency_ms": 0.03,
+      "estimated_cost_inr": 0.0
+    }
+  ]
+}
