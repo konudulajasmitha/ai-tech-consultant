@@ -1,0 +1,94 @@
+[
+  {
+    "message_id": "msg_001",
+    "sender": "client.ops@example.com",
+    "subject": "Member search settings and notifications",
+    "category": "action_required",
+    "priority": "normal",
+    "action_items": [
+      "Hi, can you confirm how member search settings and website notifications work before we launch?"
+    ],
+    "knowledge_brain": {
+      "answered": true,
+      "citations": [
+        {
+          "title": "How To Import Members Via CSV File | Brilliant Directories Documentation | BD Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+          "score": 98
+        },
+        {
+          "title": "What The Brilliant Directories Support Team Can Help With | Brilliant Directories Documentation | BD Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "score": 57
+        },
+        {
+          "title": "Adding SEO & Content To A Specific Member Search Results Page - Turn Dynamic Pages Into Static Pages | Brilliant Directories Documentation | BD Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000002518-adding-seo-content-to-a-specific-member-search-results-page-turn-dynamic-pages-into-static-pages",
+          "score": 50
+        }
+      ],
+      "human_task": null,
+      "error": null
+    },
+    "draft": {
+      "status": "draft_ready",
+      "requires_human_review": false,
+      "body": "Hi Client,\n\nBased on our knowledge base, here is what I found regarding \"Member search settings and notifications\":\nHow To Import Members Via CSV File | Brilliant Directories Documentation | BD Support: How To Import Members Via CSV File Link: https://support.brilliantdirectories.com/support/solutions/articles/5000558475 Overview Importing members can be a bit of a tricky process due to the fact that all of the data entered must be simple, clean text (no formatting, line breaks, or other things tha | What The Brilliant Directories Support Team Can Help With | Brilliant Directories Documentation | BD Support: What The Brilliant Directories Support Team Can Help With Link: https://support.brilliantdirectories.com/support/solutions/articles/5000649876 At Brilliant Directories we know that the only way the software can continue to be successful is if our user base is able to launch and grow thriving interne | Adding SEO & Content To A Specific Member Search Results Page - Turn Dynamic Pages Into Static Pages | Brilliant Directories Documentation | BD Support: Adding SEO & Content To A Specific Member Search Results Page - Turn Dynamic Pages Into Static Pages Link: https://support.brilliantdirectories.com/support/solutions/articles/12000002518 Overview The SEO data for all member search results pages in general, including how to add additional content to \n\nReference: https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file\n\nBest,\nInbox Agent (Draft for Review)"
+    }
+  },
+  {
+    "message_id": "msg_002",
+    "sender": "founder@example.com",
+    "subject": "Urgent: Custom quantum billing hook",
+    "category": "action_required",
+    "priority": "high",
+    "action_items": [
+      "Please check if Brilliant Directories supports quantum billing webhooks by tomorrow afternoon."
+    ],
+    "knowledge_brain": {
+      "answered": false,
+      "citations": [],
+      "human_task": {
+        "id": "task_0002",
+        "question": "Urgent: Custom quantum billing hook. Please check if Brilliant Directories supports quantum billing webhooks by tomorrow afternoon.",
+        "status": "open",
+        "created_at": "2026-12-10T15:18:43.839937+00:00",
+        "answer": null
+      },
+      "error": null
+    },
+    "draft": {
+      "status": "needs_human_review",
+      "requires_human_review": true,
+      "human_task_id": "task_0002",
+      "body": "Hi Founder,\n\nThanks for reaching out about \"Urgent: Custom quantum billing hook\". I am checking this item with our team and will follow up once confirmed.\n\nBest,\nInbox Agent (Draft for Review)"
+    }
+  },
+  {
+    "message_id": "msg_003",
+    "sender": "pm@example.com",
+    "subject": "Sidebar and homepage layout",
+    "category": "action_required",
+    "priority": "normal",
+    "action_items": [
+      "Can we add a sidebar to the homepage and review the checklist before Friday?"
+    ],
+    "knowledge_brain": {
+      "answered": true,
+      "citations": [
+        {
+          "title": "Settings \u00bb Domain Manager | Brilliant Directories Documentation | BD Support",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682661-settings-domain-manager",
+          "score": 214
+        }
+      ],
+      "human_task": null,
+      "error": null
+    },
+    "draft": {
+      "status": "draft_ready",
+      "requires_human_review": false,
+      "body": "Hi Pm,\n\nBased on our knowledge base, here is what I found regarding \"Sidebar and homepage layout\":\nSettings \u00bb Domain Manager | Brilliant Directories Documentation | BD Support: Settings \u00bb Domain Manager Link: https://support.brilliantdirectories.com/support/solutions/articles/5000682661 The Domain Manager\n\nReference: https://support.brilliantdirectories.com/support/solutions/articles/5000682661-settings-domain-manager\n\nBest,\nInbox Agent (Draft for Review)"
+    }
+  }
+]

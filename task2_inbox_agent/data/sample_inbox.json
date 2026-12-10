@@ -1,0 +1,20 @@
+﻿[
+{
+"id": "msg_001",
+"sender": "client.ops@example.com",
+"subject": "Member search settings and notifications",
+"body": "Hi, can you confirm how member search settings and website notifications work before we launch?"
+},
+{
+"id": "msg_002",
+"sender": "founder@example.com",
+"subject": "Urgent: Custom quantum billing hook",
+"body": "Please check if Brilliant Directories supports quantum billing webhooks by tomorrow afternoon."
+},
+{
+"id": "msg_003",
+"sender": "pm@example.com",
+"subject": "Sidebar and homepage layout",
+"body": "Can we add a sidebar to the homepage and review the checklist before Friday?"
+}
+]
