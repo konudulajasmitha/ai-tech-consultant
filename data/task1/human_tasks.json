@@ -1,0 +1,12 @@
+{
+  "tasks": [
+    {
+      "id": "task_0001",
+      "question": "nonexistent feature xyz",
+      "status": "resolved",
+      "created_at": "2026-12-10T14:57:24.482811+00:00",
+      "answer": "Nonexistent feature xyz is not available in Brilliant Directories.",
+      "resolved_at": "2026-12-10T15:05:22.357667+00:00"
+    }
+  ]
+}
