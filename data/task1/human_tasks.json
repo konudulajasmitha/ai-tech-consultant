@@ -35,6 +35,195 @@
       "status": "open",
       "created_at": "2026-12-10T15:28:23.310507+00:00",
       "answer": null
+    },
+    {
+      "id": "task_0006",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:34:20.152923+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0007",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:34:20.510374+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0008",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:34:20.805127+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0009",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:34:21.144485+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0010",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:34:21.445567+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0011",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:36:12.503526+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0012",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:36:12.885146+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0013",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:36:13.207078+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0014",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:36:13.539830+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0015",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:36:13.842311+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0016",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:36:14.189993+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0017",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:36:14.569805+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0018",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:36:14.941964+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0019",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:36:15.216956+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0020",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:36:15.568234+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0021",
+      "question": "Urgent: Custom quantum billing hook. Please check if Brilliant Directories supports quantum billing webhooks by tomorrow afternoon.",
+      "status": "open",
+      "created_at": "2026-12-10T15:39:40.648503+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0022",
+      "question": "Stakeholder requested a custom quantum billing webhook by next week.",
+      "status": "open",
+      "created_at": "2026-12-10T15:39:41.332441+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0023",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:39:41.822890+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0024",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:39:42.216636+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0025",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:39:42.507207+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0026",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:39:42.844329+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0027",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:39:43.177185+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0028",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:39:43.507820+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0029",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:39:43.871559+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0030",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:39:44.184983+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0031",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:39:44.657789+00:00",
+      "answer": null
+    },
+    {
+      "id": "task_0032",
+      "question": "Custom quantum ERP sync timeline",
+      "status": "open",
+      "created_at": "2026-12-10T15:39:45.088373+00:00",
+      "answer": null
     }
   ]
 }
